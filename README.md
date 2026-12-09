@@ -35,6 +35,11 @@ The lifestyle extract has 201,583 negative and 118,212 positive records. The bin
 
 The kidney dataset has 250 CKD and 150 Non-CKD records. The deployed model uses 14 numerical and 10 categorical inputs. Specific gravity, albumin and sugar grades are encoded numerically in the pipeline. The original benchmark includes held-out rows with missing measurements. The API requires complete input. The small hospital dataset has no external clinical validation. [Rubini, Soundarapandian and Eswaran, 2015, UCI, CC BY 4.0](https://doi.org/10.24432/C5G020)
 
+### Dataset attribution and distribution
+
+- Kamil Pytlak’s *Personal Key Indicators of Heart Disease* data card lists CC0. HealthML uses the 2020 extract from CDC BRFSS, derives a composite target, and publishes a fitted pipeline and aggregate results. [Kaggle data card](https://www.kaggle.com/datasets/kamilpytlak/personal-key-indicators-of-heart-disease) · [CDC BRFSS 2020](https://www.cdc.gov/brfss/annual_data/annual_2020.html)
+- The source for the kidney pipeline and aggregate results is *Chronic Kidney Disease* by L. Rubini, P. Soundarapandian, and P. Eswaran (2015), UCI Machine Learning Repository. HealthML normalizes categories, imputes missing values, and trains an ensemble from the source measurements. Retain the citation, license link, and description of these changes when redistributing derived artifacts. [UCI dataset](https://doi.org/10.24432/C5G020) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 Both saved pipelines use median imputation and scaling for numerical features, and most-frequent imputation and one-hot encoding for categorical features. The kidney classifier averages the class scores from SVM, logistic regression, and Extra Trees with equal weights.
 
 | Benchmark | Accuracy | Balanced accuracy | Precision | Recall | F1 | ROC-AUC | Average precision |
@@ -51,7 +56,9 @@ The versioned runtime bundles are under `Backend/myapp/ML/lifestyle/v2.0.0` and 
 
 ### Reproduce the aggregate exports
 
-Use the original local datasets, saved split archives, and candidate pipelines in the locations documented in `ML_Training/finalize_benchmarks.py`. The supplied notebooks contain no cells. The script uses saved artifacts and performs no fitting.
+Use the original local datasets, saved split archives, and candidate pipelines in the locations documented in `ML_Training/finalize_benchmarks.py`. This script uses saved artifacts and performs no fitting.
+
+VS Code recovery restored 35 lifestyle and 40 kidney training cells. The recovered copies preserve the source code and exclude saved outputs and execution counts. The original empty notebook files and raw editor backups stay local. [Lifestyle notebook](ML_Training/recovered/HealthML_Local.ipynb) · [Kidney notebook](ML_Training/recovered/KidneyML_Local.ipynb)
 
 ```powershell
 ML_Training/.venv/Scripts/python.exe -B ML_Training/finalize_benchmarks.py
@@ -96,11 +103,14 @@ Set `HEALTHML_BROWSER=chrome` to use an installed Chrome browser. The integratio
 
 ## Deployment preparation
 
-The Render blueprint defines a separate `healthml-v2-api` service with manual deployments and a generated Django secret. Set `DJANGO_CORS_ORIGINS` to the exact deployed frontend origin or a comma-separated list of origins. Render supplies its external hostname. Set `DJANGO_ALLOWED_HOSTS` for any custom hostnames. `DJANGO_ENV=production` disables debug and enables HTTPS redirection outside the health check. Configure HSTS at the HTTPS edge according to the domain policy. [Render blueprint reference](https://render.com/docs/blueprint-spec)
+The Render blueprint defines a separate `healthml-v2-api` service on `feature/healthml-v2` with manual deployments and a generated `DJANGO_SECRET_KEY`. Set `DJANGO_CORS_ORIGINS` to the exact frontend origin or a comma-separated list of origins. Render supplies `RENDER`, `RENDER_EXTERNAL_HOSTNAME` and `PORT`. Set `DJANGO_ALLOWED_HOSTS` for any custom hostnames. `DJANGO_ENV=production` disables debug and enables HTTPS redirection outside the health check. [Render blueprint reference](https://render.com/docs/blueprint-spec)
 
-The start command runs from `Backend`.
+The blueprint sets `DJANGO_HSTS_SECONDS=3600`. Django returns `Strict-Transport-Security: max-age=3600` on production requests marked HTTPS by Render’s proxy. Verify the header on the deployed health and API routes before increasing the duration to `31536000`. HSTS applies to the API hostname. Include subdomains or preload only after verifying HTTPS coverage for the entire domain. If another edge supplies HSTS, set `DJANGO_HSTS_SECONDS=0` and verify the edge's header instead. [Django HSTS guidance](https://docs.djangoproject.com/en/5.2/ref/middleware/#http-strict-transport-security)
+
+The build and start commands run from `Backend`. Prediction and health routes use no database or Django static assets. The service build requires zero migrations, static collection, raw datasets, or training notebooks.
 
 ```sh
+python -m pip install -r requirements.txt
 gunicorn Backend.wsgi:application --bind 0.0.0.0:$PORT --workers 1 --threads 2
 ```
 

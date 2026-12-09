@@ -1,6 +1,7 @@
 services:
   - type: web
     name: healthml-v2-api
+    branch: feature/healthml-v2
     runtime: python
     plan: free
     rootDir: Backend
@@ -17,6 +18,8 @@ services:
         generateValue: true
       - key: DJANGO_CORS_ORIGINS
         sync: false
+      - key: DJANGO_HSTS_SECONDS
+        value: "3600"
       - key: OPENBLAS_NUM_THREADS
         value: "1"
       - key: OMP_NUM_THREADS

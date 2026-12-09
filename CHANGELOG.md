@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Updated the runtime to Django 5.2.20 and Next.js 16.5.1. Addressed frontend dependency advisories with targeted updates and removal of unused packages.
+- Enabled production HSTS for the Render API hostname and pinned the blueprint to the feature branch.
+- Corrected bar chart axis rendering and added regression coverage for axes and nonzero bars.
+- Recovered the original lifestyle and kidney training code from VS Code backups and excluded saved notebook outputs.
+
 ## 2.0.0
 
 - Exported the saved LightGBM lifestyle pipeline with independent held-out evaluation, feature importances, and aggregate analytics.

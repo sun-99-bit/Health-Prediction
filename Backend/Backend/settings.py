@@ -23,6 +23,15 @@ DATA_UPLOAD_MAX_MEMORY_SIZE = 8192
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https") if environ.get("RENDER") == "true" else None
 SECURE_SSL_REDIRECT = production
 SECURE_REDIRECT_EXEMPT = [r"^api/health/$"]
+SECURE_HSTS_SECONDS = 0
+if production:
+    hsts_seconds = environ.get("DJANGO_HSTS_SECONDS", "3600")
+    try:
+        SECURE_HSTS_SECONDS = int(hsts_seconds)
+    except ValueError as exc:
+        raise ImproperlyConfigured("DJANGO_HSTS_SECONDS must be a nonnegative integer.") from exc
+    if SECURE_HSTS_SECONDS < 0:
+        raise ImproperlyConfigured("DJANGO_HSTS_SECONDS must be a nonnegative integer.")
 SESSION_COOKIE_SECURE = production
 CSRF_COOKIE_SECURE = production
 
