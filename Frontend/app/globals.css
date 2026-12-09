@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 body {
-  font-family: var(--font-inter), system-ui, sans-serif;
+  font-family: system-ui, sans-serif;
 }
 
 html {
@@ -22,13 +22,13 @@ html.dark {
 
 @layer base {
   :root {
-    --background: 195 20% 97%;
-    --foreground: 200 25% 10%;
+    --background: 200 18% 97%;
+    --foreground: 196 29% 13%;
     --card: 0 0% 100%;
     --card-foreground: 200 25% 10%;
     --popover: 0 0% 100%;
     --popover-foreground: 200 25% 10%;
-    --primary: 174 62% 38%;
+    --primary: 174 61% 29%;
     --primary-foreground: 0 0% 100%;
     --secondary: 195 15% 94%;
     --secondary-foreground: 200 25% 15%;
@@ -41,15 +41,15 @@ html.dark {
     --border: 195 15% 89%;
     --input: 195 15% 89%;
     --ring: 174 62% 38%;
-    --chart-1: 174 62% 38%;
+    --chart-1: 174 60% 38%;
     --chart-2: 199 89% 48%;
     --chart-3: 43 74% 49%;
     --chart-4: 27 87% 67%;
     --chart-5: 12 76% 61%;
-    --radius: 0.75rem;
-    --sidebar-background: 200 25% 12%;
+    --radius: 0.5rem;
+    --sidebar-background: 193 29% 12%;
     --sidebar-foreground: 195 15% 92%;
-    --sidebar-primary: 174 62% 45%;
+    --sidebar-primary: 174 46% 25%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 200 20% 18%;
     --sidebar-accent-foreground: 195 15% 92%;
@@ -68,11 +68,11 @@ html.dark {
     --popover: 200 20% 10%;
     --popover-foreground: 195 15% 92%;
     --primary: 174 62% 45%;
-    --primary-foreground: 0 0% 100%;
+    --primary-foreground: 200 25% 7%;
     --secondary: 200 15% 15%;
     --secondary-foreground: 195 15% 92%;
     --muted: 200 15% 15%;
-    --muted-foreground: 200 10% 55%;
+    --muted-foreground: 200 16% 68%;
     --accent: 200 15% 15%;
     --accent-foreground: 195 15% 92%;
     --destructive: 0 62% 45%;
@@ -88,7 +88,7 @@ html.dark {
     --sidebar-background: 200 25% 5%;
     --sidebar-foreground: 195 15% 92%;
     --sidebar-primary: 174 62% 50%;
-    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-primary-foreground: 200 25% 7%;
     --sidebar-accent: 200 20% 12%;
     --sidebar-accent-foreground: 195 15% 92%;
     --sidebar-border: 200 15% 14%;

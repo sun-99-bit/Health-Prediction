@@ -1,16 +1,12 @@
 import React from "react"
 import type { Metadata, Viewport } from 'next'
-import { Inter, JetBrains_Mono } from 'next/font/google'
 import { ThemeProvider } from '@/components/theme-provider'
 
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
-const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains' })
-
 export const metadata: Metadata = {
-  title: 'HealthML Dashboard - Health & Lifestyle Prediction System',
-  description: 'ML-powered health risk prediction dashboard with exploratory analytics, model comparison, and lifestyle recommendations.',
+  title: 'HealthML 2.0 | Model Benchmarks',
+  description: 'Explore the lifestyle and chronic kidney disease benchmark datasets, model evaluations, and educational classification tools.',
 }
 
 export const viewport: Viewport = {
@@ -26,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${jetbrains.variable}`}>
+    <html lang="en" suppressHydrationWarning>
       <body className="font-sans antialiased">
         <ThemeProvider
           attribute="class"
