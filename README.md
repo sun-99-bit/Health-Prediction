@@ -1,6 +1,6 @@
 # HealthML 2.0
 
-HealthML provides educational classification, model evaluation, and aggregate dataset exploration. The app uses Next.js and Django with two versioned pipelines. The original services are [on Vercel](https://health-prediction-eta.vercel.app/) and [on Render](https://health-prediction-1rcn.onrender.com).
+HealthML provides educational classification, model evaluation, and aggregate dataset exploration. The app uses Next.js and Django with two versioned pipelines. [Production dashboard on Vercel](https://health-prediction-eta.vercel.app/) · [Production API on Render](https://healthml-v2-api.onrender.com)
 
 ## Local development
 
@@ -101,7 +101,7 @@ pnpm test:e2e
 
 Set `HEALTHML_BROWSER=chrome` to use an installed Chrome browser. The integration suite starts a local Django API and serves the production Next.js build. It checks both model requests, artifact-backed confusion matrices, all cohort charts, layouts, navigation, theme switching, and the offline state.
 
-## Deployment preparation
+## Deployment
 
 The Render blueprint defines a separate `healthml-v2-api` service on `feature/healthml-v2` with manual deployments and a generated `DJANGO_SECRET_KEY`. Set `DJANGO_CORS_ORIGINS` to the exact frontend origin or a comma-separated list of origins. Render supplies `RENDER`, `RENDER_EXTERNAL_HOSTNAME` and `PORT`. Set `DJANGO_ALLOWED_HOSTS` for any custom hostnames. `DJANGO_ENV=production` disables debug and enables HTTPS redirection outside the health check. [Render blueprint reference](https://render.com/docs/blueprint-spec)
 
@@ -114,4 +114,6 @@ python -m pip install -r requirements.txt
 gunicorn Backend.wsgi:application --bind 0.0.0.0:$PORT --workers 1 --threads 2
 ```
 
-Set the Vercel project root to `Frontend` and build with `NEXT_PUBLIC_API_URL` set to the new backend origin. Rebuild when the public API URL changes. After approval and deployment, check `/api/health/` and both model endpoints before switching the frontend origin.
+Set the Vercel project root to `Frontend` and build with `NEXT_PUBLIC_API_URL` set to `https://healthml-v2-api.onrender.com`. Rebuild when the public API URL changes. After deployment, check `/api/health/` and both prediction endpoints.
+
+For branch previews, configure `NEXT_PUBLIC_API_URL` in Vercel under **Settings → Environment Variables**. Select **Preview** and scope it to `feature/healthml-v2`. Use the intended preview API origin and include the resulting Vercel preview origin in that API's `DJANGO_CORS_ORIGINS`. Environment variable changes take effect on the next deployment. [Vercel preview environment variables](https://vercel.com/docs/environment-variables#preview-environment-variables)
