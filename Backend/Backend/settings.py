@@ -1,10 +1,30 @@
+from os import environ
 from pathlib import Path
+from secrets import token_urlsafe
+
+from django.core.exceptions import ImproperlyConfigured
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = 'django-insecure-12345'  # development only
-DEBUG = True
-ALLOWED_HOSTS = ["*"]  # allow all for dev
+def env_list(name, default=""):
+    return [value.strip() for value in environ.get(name, default).split(",") if value.strip()]
+
+
+production = environ.get("RENDER") == "true" or environ.get("DJANGO_ENV") == "production"
+SECRET_KEY = environ.get("DJANGO_SECRET_KEY")
+if not SECRET_KEY and production:
+    raise ImproperlyConfigured("DJANGO_SECRET_KEY must be configured in production.")
+SECRET_KEY = SECRET_KEY or token_urlsafe(48)
+DEBUG = not production and environ.get("DJANGO_DEBUG") == "1"
+ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "" if production else "localhost,127.0.0.1,[::1]")
+if render_hostname := environ.get("RENDER_EXTERNAL_HOSTNAME"):
+    ALLOWED_HOSTS.append(render_hostname)
+DATA_UPLOAD_MAX_MEMORY_SIZE = 8192
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https") if environ.get("RENDER") == "true" else None
+SECURE_SSL_REDIRECT = production
+SECURE_REDIRECT_EXEMPT = [r"^api/health/$"]
+SESSION_COOKIE_SECURE = production
+CSRF_COOKIE_SECURE = production
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -13,8 +33,7 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    "rest_framework",       # for API
-    "corsheaders",          # for frontend React
+    "corsheaders",
     "myapp",
 ]
 
@@ -50,10 +69,8 @@ WSGI_APPLICATION = 'Backend.wsgi.application'
 DATABASES = {}
 
 # CORS
-CORS_ALLOWED_ORIGINS = [
-    "http://localhost:3000",
-    "https://health-prediction-rho.vercel.app",
-]
+CORS_ALLOWED_ORIGINS = env_list("DJANGO_CORS_ORIGINS", "" if production else "http://localhost:3000,http://127.0.0.1:3000")
+CORS_URLS_REGEX = r"^/api/"
 
 STATIC_URL = 'static/'
 
