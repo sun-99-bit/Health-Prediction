@@ -1,0 +1,99 @@
+{
+  "model_name": "LightGBM Advanced",
+  "model_type": "LightGBM classifier",
+  "model_version": "2.0.0",
+  "dataset": "Lifestyle Health Dataset",
+  "dataset_records": 319795,
+  "input_features": 11,
+  "features": [
+    "BMI",
+    "SleepTime",
+    "PhysicalHealth",
+    "MentalHealth",
+    "AgeCategory",
+    "Sex",
+    "Smoking",
+    "AlcoholDrinking",
+    "PhysicalActivity",
+    "DiffWalking",
+    "GenHealth"
+  ],
+  "numeric_features": [
+    "BMI",
+    "SleepTime",
+    "PhysicalHealth",
+    "MentalHealth"
+  ],
+  "categorical_features": [
+    "AgeCategory",
+    "Sex",
+    "Smoking",
+    "AlcoholDrinking",
+    "PhysicalActivity",
+    "DiffWalking",
+    "GenHealth"
+  ],
+  "categories": {
+    "AgeCategory": [
+      "18-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80 or older"
+    ],
+    "Sex": [
+      "Female",
+      "Male"
+    ],
+    "Smoking": [
+      "No",
+      "Yes"
+    ],
+    "AlcoholDrinking": [
+      "No",
+      "Yes"
+    ],
+    "PhysicalActivity": [
+      "No",
+      "Yes"
+    ],
+    "DiffWalking": [
+      "No",
+      "Yes"
+    ],
+    "GenHealth": [
+      "Excellent",
+      "Fair",
+      "Good",
+      "Poor",
+      "Very good"
+    ]
+  },
+  "classes": {
+    "0": "No selected condition reported",
+    "1": "At least one selected condition reported"
+  },
+  "model_size_mb": 0.563,
+  "model_sha256": "566a350df4543116c5dbd650d1ce71a7c046912456f96b7a1f8147b16f622042",
+  "dataset_sha256": "90a1e2e8bdcb4aba54314a41d35d2ac3be4763e459df33951e08e415f527f5a8",
+  "split_sha256": "c9d9344f2067552d25254afdc55eb232ddde0e233f2b83d585cefecaa699a073",
+  "python_version": "3.11.9",
+  "dependencies": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "lightgbm": "4.7.0"
+  },
+  "disclaimer": "Educational classification of reported condition history. The score has no validated prospective or diagnostic interpretation."
+}

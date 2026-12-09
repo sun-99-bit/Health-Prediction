@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ML Training
+ML_Training/dataset/
+ML_Training/models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+.next/
+*.tsbuildinfo
+Frontend/next-env.d.ts
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.pnpm-store/
+.pytest_cache/
+.ruff_cache/
+.cache/
+playwright-report/
+test-results/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*

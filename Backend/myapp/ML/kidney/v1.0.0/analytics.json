@@ -1,0 +1,814 @@
+{
+  "records": 400,
+  "original_columns": 26,
+  "class_distribution": [
+    {
+      "label": "Non-CKD",
+      "value": 150
+    },
+    {
+      "label": "CKD",
+      "value": 250
+    }
+  ],
+  "missing_values": [
+    {
+      "label": "age",
+      "value": 9
+    },
+    {
+      "label": "bp",
+      "value": 12
+    },
+    {
+      "label": "sg",
+      "value": 47
+    },
+    {
+      "label": "al",
+      "value": 46
+    },
+    {
+      "label": "su",
+      "value": 49
+    },
+    {
+      "label": "bgr",
+      "value": 44
+    },
+    {
+      "label": "bu",
+      "value": 19
+    },
+    {
+      "label": "sc",
+      "value": 17
+    },
+    {
+      "label": "sod",
+      "value": 87
+    },
+    {
+      "label": "pot",
+      "value": 88
+    },
+    {
+      "label": "hemo",
+      "value": 52
+    },
+    {
+      "label": "pcv",
+      "value": 71
+    },
+    {
+      "label": "wc",
+      "value": 106
+    },
+    {
+      "label": "rc",
+      "value": 131
+    },
+    {
+      "label": "rbc",
+      "value": 152
+    },
+    {
+      "label": "pc",
+      "value": 65
+    },
+    {
+      "label": "pcc",
+      "value": 4
+    },
+    {
+      "label": "ba",
+      "value": 4
+    },
+    {
+      "label": "htn",
+      "value": 2
+    },
+    {
+      "label": "dm",
+      "value": 2
+    },
+    {
+      "label": "cad",
+      "value": 2
+    },
+    {
+      "label": "appet",
+      "value": 1
+    },
+    {
+      "label": "pe",
+      "value": 1
+    },
+    {
+      "label": "ane",
+      "value": 1
+    }
+  ],
+  "cohorts": [
+    {
+      "label": "All records",
+      "records": 400,
+      "charts": [
+        {
+          "title": "Class distribution",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "Non-CKD",
+              "value": 150
+            },
+            {
+              "label": "CKD",
+              "value": 250
+            }
+          ]
+        },
+        {
+          "title": "Missing laboratory and urine measurements",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "sg",
+              "value": 47
+            },
+            {
+              "label": "al",
+              "value": 46
+            },
+            {
+              "label": "su",
+              "value": 49
+            },
+            {
+              "label": "rbc",
+              "value": 152
+            },
+            {
+              "label": "pc",
+              "value": 65
+            },
+            {
+              "label": "pcc",
+              "value": 4
+            },
+            {
+              "label": "ba",
+              "value": 4
+            },
+            {
+              "label": "bgr",
+              "value": 44
+            },
+            {
+              "label": "bu",
+              "value": 19
+            },
+            {
+              "label": "sc",
+              "value": 17
+            },
+            {
+              "label": "sod",
+              "value": 87
+            },
+            {
+              "label": "pot",
+              "value": 88
+            },
+            {
+              "label": "hemo",
+              "value": 52
+            },
+            {
+              "label": "pcv",
+              "value": 71
+            },
+            {
+              "label": "wc",
+              "value": 106
+            },
+            {
+              "label": "rc",
+              "value": 131
+            }
+          ]
+        },
+        {
+          "title": "Age (years)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201318",
+              "value": 19
+            },
+            {
+              "label": "18\u201330",
+              "value": 25
+            },
+            {
+              "label": "30\u201345",
+              "value": 70
+            },
+            {
+              "label": "45\u201360",
+              "value": 126
+            },
+            {
+              "label": "60\u201375",
+              "value": 131
+            },
+            {
+              "label": "75+",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "title": "Serum creatinine (mg/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u20131",
+              "value": 103
+            },
+            {
+              "label": "1\u20132",
+              "value": 141
+            },
+            {
+              "label": "2\u20134",
+              "value": 71
+            },
+            {
+              "label": "4\u20138",
+              "value": 39
+            },
+            {
+              "label": "8\u201316",
+              "value": 21
+            },
+            {
+              "label": "16+",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "title": "Blood urea (mg/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201320",
+              "value": 46
+            },
+            {
+              "label": "20\u201340",
+              "value": 129
+            },
+            {
+              "label": "40\u201380",
+              "value": 130
+            },
+            {
+              "label": "80\u2013160",
+              "value": 56
+            },
+            {
+              "label": "160\u2013320",
+              "value": 18
+            },
+            {
+              "label": "320+",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "title": "Haemoglobin (g/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u20135",
+              "value": 2
+            },
+            {
+              "label": "5\u20138",
+              "value": 20
+            },
+            {
+              "label": "8\u201311",
+              "value": 86
+            },
+            {
+              "label": "11\u201314",
+              "value": 115
+            },
+            {
+              "label": "14\u201317",
+              "value": 108
+            },
+            {
+              "label": "17+",
+              "value": 17
+            }
+          ]
+        },
+        {
+          "title": "Urine albumin grade",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 199
+            },
+            {
+              "label": "1.0",
+              "value": 44
+            },
+            {
+              "label": "2.0",
+              "value": 43
+            },
+            {
+              "label": "3.0",
+              "value": 43
+            },
+            {
+              "label": "4.0",
+              "value": 24
+            },
+            {
+              "label": "5.0",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "CKD",
+      "records": 250,
+      "charts": [
+        {
+          "title": "Class distribution",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "Non-CKD",
+              "value": 0
+            },
+            {
+              "label": "CKD",
+              "value": 250
+            }
+          ]
+        },
+        {
+          "title": "Missing laboratory and urine measurements",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "sg",
+              "value": 42
+            },
+            {
+              "label": "al",
+              "value": 41
+            },
+            {
+              "label": "su",
+              "value": 44
+            },
+            {
+              "label": "rbc",
+              "value": 143
+            },
+            {
+              "label": "pc",
+              "value": 56
+            },
+            {
+              "label": "pcc",
+              "value": 0
+            },
+            {
+              "label": "ba",
+              "value": 0
+            },
+            {
+              "label": "bgr",
+              "value": 38
+            },
+            {
+              "label": "bu",
+              "value": 13
+            },
+            {
+              "label": "sc",
+              "value": 12
+            },
+            {
+              "label": "sod",
+              "value": 82
+            },
+            {
+              "label": "pot",
+              "value": 83
+            },
+            {
+              "label": "hemo",
+              "value": 46
+            },
+            {
+              "label": "pcv",
+              "value": 67
+            },
+            {
+              "label": "wc",
+              "value": 99
+            },
+            {
+              "label": "rc",
+              "value": 124
+            }
+          ]
+        },
+        {
+          "title": "Age (years)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201318",
+              "value": 16
+            },
+            {
+              "label": "18\u201330",
+              "value": 6
+            },
+            {
+              "label": "30\u201345",
+              "value": 22
+            },
+            {
+              "label": "45\u201360",
+              "value": 80
+            },
+            {
+              "label": "60\u201375",
+              "value": 103
+            },
+            {
+              "label": "75+",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "title": "Serum creatinine (mg/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u20131",
+              "value": 20
+            },
+            {
+              "label": "1\u20132",
+              "value": 79
+            },
+            {
+              "label": "2\u20134",
+              "value": 71
+            },
+            {
+              "label": "4\u20138",
+              "value": 39
+            },
+            {
+              "label": "8\u201316",
+              "value": 21
+            },
+            {
+              "label": "16+",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "title": "Blood urea (mg/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201320",
+              "value": 19
+            },
+            {
+              "label": "20\u201340",
+              "value": 62
+            },
+            {
+              "label": "40\u201380",
+              "value": 80
+            },
+            {
+              "label": "80\u2013160",
+              "value": 56
+            },
+            {
+              "label": "160\u2013320",
+              "value": 18
+            },
+            {
+              "label": "320+",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "title": "Haemoglobin (g/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u20135",
+              "value": 2
+            },
+            {
+              "label": "5\u20138",
+              "value": 20
+            },
+            {
+              "label": "8\u201311",
+              "value": 86
+            },
+            {
+              "label": "11\u201314",
+              "value": 84
+            },
+            {
+              "label": "14\u201317",
+              "value": 12
+            },
+            {
+              "label": "17+",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "title": "Urine albumin grade",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 54
+            },
+            {
+              "label": "1.0",
+              "value": 44
+            },
+            {
+              "label": "2.0",
+              "value": 43
+            },
+            {
+              "label": "3.0",
+              "value": 43
+            },
+            {
+              "label": "4.0",
+              "value": 24
+            },
+            {
+              "label": "5.0",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Non-CKD",
+      "records": 150,
+      "charts": [
+        {
+          "title": "Class distribution",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "Non-CKD",
+              "value": 150
+            },
+            {
+              "label": "CKD",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "title": "Missing laboratory and urine measurements",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "sg",
+              "value": 5
+            },
+            {
+              "label": "al",
+              "value": 5
+            },
+            {
+              "label": "su",
+              "value": 5
+            },
+            {
+              "label": "rbc",
+              "value": 9
+            },
+            {
+              "label": "pc",
+              "value": 9
+            },
+            {
+              "label": "pcc",
+              "value": 4
+            },
+            {
+              "label": "ba",
+              "value": 4
+            },
+            {
+              "label": "bgr",
+              "value": 6
+            },
+            {
+              "label": "bu",
+              "value": 6
+            },
+            {
+              "label": "sc",
+              "value": 5
+            },
+            {
+              "label": "sod",
+              "value": 5
+            },
+            {
+              "label": "pot",
+              "value": 5
+            },
+            {
+              "label": "hemo",
+              "value": 6
+            },
+            {
+              "label": "pcv",
+              "value": 4
+            },
+            {
+              "label": "wc",
+              "value": 7
+            },
+            {
+              "label": "rc",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "title": "Age (years)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201318",
+              "value": 3
+            },
+            {
+              "label": "18\u201330",
+              "value": 19
+            },
+            {
+              "label": "30\u201345",
+              "value": 48
+            },
+            {
+              "label": "45\u201360",
+              "value": 46
+            },
+            {
+              "label": "60\u201375",
+              "value": 28
+            },
+            {
+              "label": "75+",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "title": "Serum creatinine (mg/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u20131",
+              "value": 83
+            },
+            {
+              "label": "1\u20132",
+              "value": 62
+            },
+            {
+              "label": "2\u20134",
+              "value": 0
+            },
+            {
+              "label": "4\u20138",
+              "value": 0
+            },
+            {
+              "label": "8\u201316",
+              "value": 0
+            },
+            {
+              "label": "16+",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "title": "Blood urea (mg/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201320",
+              "value": 27
+            },
+            {
+              "label": "20\u201340",
+              "value": 67
+            },
+            {
+              "label": "40\u201380",
+              "value": 50
+            },
+            {
+              "label": "80\u2013160",
+              "value": 0
+            },
+            {
+              "label": "160\u2013320",
+              "value": 0
+            },
+            {
+              "label": "320+",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "title": "Haemoglobin (g/dL)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u20135",
+              "value": 0
+            },
+            {
+              "label": "5\u20138",
+              "value": 0
+            },
+            {
+              "label": "8\u201311",
+              "value": 0
+            },
+            {
+              "label": "11\u201314",
+              "value": 31
+            },
+            {
+              "label": "14\u201317",
+              "value": 96
+            },
+            {
+              "label": "17+",
+              "value": 17
+            }
+          ]
+        },
+        {
+          "title": "Urine albumin grade",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 145
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

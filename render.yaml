@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: healthml-v2-api
+    branch: feature/healthml-v2
+    runtime: python
+    plan: free
+    rootDir: Backend
+    autoDeployTrigger: "off"
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: gunicorn Backend.wsgi:application --bind 0.0.0.0:$PORT --workers 1 --threads 2
+    healthCheckPath: /api/health/
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: DJANGO_ENV
+        value: production
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_CORS_ORIGINS
+        sync: false
+      - key: DJANGO_HSTS_SECONDS
+        value: "3600"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      - key: PYTHONDONTWRITEBYTECODE
+        value: "1"

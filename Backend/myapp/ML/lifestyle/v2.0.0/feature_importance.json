@@ -1,0 +1,133 @@
+{
+  "importance_type": "split",
+  "transformed_features": [
+    {
+      "feature": "numeric__BMI",
+      "importance": 2917
+    },
+    {
+      "feature": "numeric__SleepTime",
+      "importance": 1151
+    },
+    {
+      "feature": "numeric__PhysicalHealth",
+      "importance": 879
+    },
+    {
+      "feature": "numeric__MentalHealth",
+      "importance": 1031
+    },
+    {
+      "feature": "categorical__AgeCategory_18-24",
+      "importance": 230
+    },
+    {
+      "feature": "categorical__AgeCategory_25-29",
+      "importance": 244
+    },
+    {
+      "feature": "categorical__AgeCategory_30-34",
+      "importance": 286
+    },
+    {
+      "feature": "categorical__AgeCategory_35-39",
+      "importance": 288
+    },
+    {
+      "feature": "categorical__AgeCategory_40-44",
+      "importance": 207
+    },
+    {
+      "feature": "categorical__AgeCategory_45-49",
+      "importance": 184
+    },
+    {
+      "feature": "categorical__AgeCategory_50-54",
+      "importance": 105
+    },
+    {
+      "feature": "categorical__AgeCategory_55-59",
+      "importance": 112
+    },
+    {
+      "feature": "categorical__AgeCategory_60-64",
+      "importance": 199
+    },
+    {
+      "feature": "categorical__AgeCategory_65-69",
+      "importance": 283
+    },
+    {
+      "feature": "categorical__AgeCategory_70-74",
+      "importance": 342
+    },
+    {
+      "feature": "categorical__AgeCategory_75-79",
+      "importance": 340
+    },
+    {
+      "feature": "categorical__AgeCategory_80 or older",
+      "importance": 366
+    },
+    {
+      "feature": "categorical__Sex_Female",
+      "importance": 663
+    },
+    {
+      "feature": "categorical__Sex_Male",
+      "importance": 88
+    },
+    {
+      "feature": "categorical__Smoking_No",
+      "importance": 199
+    },
+    {
+      "feature": "categorical__Smoking_Yes",
+      "importance": 48
+    },
+    {
+      "feature": "categorical__AlcoholDrinking_No",
+      "importance": 185
+    },
+    {
+      "feature": "categorical__AlcoholDrinking_Yes",
+      "importance": 36
+    },
+    {
+      "feature": "categorical__PhysicalActivity_No",
+      "importance": 190
+    },
+    {
+      "feature": "categorical__PhysicalActivity_Yes",
+      "importance": 46
+    },
+    {
+      "feature": "categorical__DiffWalking_No",
+      "importance": 272
+    },
+    {
+      "feature": "categorical__DiffWalking_Yes",
+      "importance": 43
+    },
+    {
+      "feature": "categorical__GenHealth_Excellent",
+      "importance": 198
+    },
+    {
+      "feature": "categorical__GenHealth_Fair",
+      "importance": 219
+    },
+    {
+      "feature": "categorical__GenHealth_Good",
+      "importance": 188
+    },
+    {
+      "feature": "categorical__GenHealth_Poor",
+      "importance": 247
+    },
+    {
+      "feature": "categorical__GenHealth_Very good",
+      "importance": 214
+    }
+  ]
+}

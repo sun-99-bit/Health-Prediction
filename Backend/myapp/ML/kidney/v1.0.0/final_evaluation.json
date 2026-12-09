@@ -1,0 +1,63 @@
+{
+    "project": "KidneyML",
+    "model_name": "Soft Voting Ensemble",
+    "dataset_records": 400,
+    "input_features": 24,
+    "training_samples": 320,
+    "testing_samples": 80,
+    "correct_predictions": 80,
+    "incorrect_predictions": 0,
+    "cross_validation_accuracy": 1.0,
+    "test_metrics": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0
+    },
+    "accuracy_confidence_interval": {
+        "lower": 0.954180263735425,
+        "upper": 1.0
+    },
+    "confusion_matrix": [
+        [
+            30,
+            0
+        ],
+        [
+            0,
+            50
+        ]
+    ],
+    "missingness_only_cv_accuracy": 0.815625,
+    "classification_report": {
+        "Non-CKD": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+        },
+        "CKD": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 50.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 80.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 80.0
+        }
+    },
+    "disclaimer": "Educational benchmark model. Not clinically validated for medical diagnosis."
+}

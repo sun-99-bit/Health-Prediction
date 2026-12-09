@@ -1,0 +1,127 @@
+{
+    "project": "KidneyML",
+    "model_version": "1.0.0",
+    "model_name": "Soft Voting Ensemble",
+    "model_type": "Soft Voting Ensemble",
+    "dataset": "Chronic Kidney Disease Dataset",
+    "dataset_records": 400,
+    "input_features": 24,
+    "features": [
+        "age",
+        "bp",
+        "sg",
+        "al",
+        "su",
+        "bgr",
+        "bu",
+        "sc",
+        "sod",
+        "pot",
+        "hemo",
+        "pcv",
+        "wc",
+        "rc",
+        "rbc",
+        "pc",
+        "pcc",
+        "ba",
+        "htn",
+        "dm",
+        "cad",
+        "appet",
+        "pe",
+        "ane"
+    ],
+    "numeric_features": [
+        "age",
+        "bp",
+        "sg",
+        "al",
+        "su",
+        "bgr",
+        "bu",
+        "sc",
+        "sod",
+        "pot",
+        "hemo",
+        "pcv",
+        "wc",
+        "rc"
+    ],
+    "categorical_features": [
+        "rbc",
+        "pc",
+        "pcc",
+        "ba",
+        "htn",
+        "dm",
+        "cad",
+        "appet",
+        "pe",
+        "ane"
+    ],
+    "classes": {
+        "0": "Non-CKD",
+        "1": "CKD"
+    },
+    "categories": {
+        "rbc": [
+            "abnormal",
+            "normal"
+        ],
+        "pc": [
+            "abnormal",
+            "normal"
+        ],
+        "pcc": [
+            "notpresent",
+            "present"
+        ],
+        "ba": [
+            "notpresent",
+            "present"
+        ],
+        "htn": [
+            "no",
+            "yes"
+        ],
+        "dm": [
+            "no",
+            "yes"
+        ],
+        "cad": [
+            "no",
+            "yes"
+        ],
+        "appet": [
+            "good",
+            "poor"
+        ],
+        "pe": [
+            "no",
+            "yes"
+        ],
+        "ane": [
+            "no",
+            "yes"
+        ]
+    },
+    "training_samples": 320,
+    "testing_samples": 80,
+    "cross_validation_accuracy": 1.0,
+    "testing_accuracy": 1.0,
+    "model_size_mb": 0.107,
+    "model_sha256": "78978fbcae7020ab3379014b2a31f5ab0e7e62b3d464f83d572402df51e8e0bb",
+    "dataset_sha256": "835c57ec100db2d3751165fae615fec425caf444cca23bab6a853d4c08bf5556",
+    "python_version": "3.11.9",
+    "dependencies": {
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6",
+        "pandas": "3.1.2",
+        "scipy": "1.17.1",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.8.0"
+    },
+    "random_seed": 42,
+    "disclaimer": "Educational CKD classification model. Not clinically validated for medical diagnosis."
+}

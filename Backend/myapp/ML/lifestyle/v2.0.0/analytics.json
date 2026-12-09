@@ -1,0 +1,1647 @@
+{
+  "records": 319795,
+  "original_columns": 18,
+  "class_distribution": [
+    {
+      "label": "No selected condition reported",
+      "value": 201583
+    },
+    {
+      "label": "At least one selected condition reported",
+      "value": 118212
+    }
+  ],
+  "missing_values": [
+    {
+      "label": "BMI",
+      "value": 0
+    },
+    {
+      "label": "SleepTime",
+      "value": 0
+    },
+    {
+      "label": "PhysicalHealth",
+      "value": 0
+    },
+    {
+      "label": "MentalHealth",
+      "value": 0
+    },
+    {
+      "label": "AgeCategory",
+      "value": 0
+    },
+    {
+      "label": "Sex",
+      "value": 0
+    },
+    {
+      "label": "Smoking",
+      "value": 0
+    },
+    {
+      "label": "AlcoholDrinking",
+      "value": 0
+    },
+    {
+      "label": "PhysicalActivity",
+      "value": 0
+    },
+    {
+      "label": "DiffWalking",
+      "value": 0
+    },
+    {
+      "label": "GenHealth",
+      "value": 0
+    }
+  ],
+  "cohorts": [
+    {
+      "label": "All records",
+      "records": 319795,
+      "charts": [
+        {
+          "title": "Reported condition prevalence by age",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "18-24",
+              "value": 19.711355867831372,
+              "total": 21064
+            },
+            {
+              "label": "25-29",
+              "value": 19.534060749041583,
+              "total": 16955
+            },
+            {
+              "label": "30-34",
+              "value": 19.362235375673226,
+              "total": 18753
+            },
+            {
+              "label": "35-39",
+              "value": 19.97566909975669,
+              "total": 20550
+            },
+            {
+              "label": "40-44",
+              "value": 23.52185089974293,
+              "total": 21006
+            },
+            {
+              "label": "45-49",
+              "value": 27.571015556881278,
+              "total": 21791
+            },
+            {
+              "label": "50-54",
+              "value": 31.762666456544007,
+              "total": 25382
+            },
+            {
+              "label": "55-59",
+              "value": 36.566186107470514,
+              "total": 29757
+            },
+            {
+              "label": "60-64",
+              "value": 41.391082348750224,
+              "total": 33686
+            },
+            {
+              "label": "65-69",
+              "value": 46.358818189804104,
+              "total": 34151
+            },
+            {
+              "label": "70-74",
+              "value": 53.11443746982134,
+              "total": 31065
+            },
+            {
+              "label": "75-79",
+              "value": 57.88567172516525,
+              "total": 21482
+            },
+            {
+              "label": "80 or older",
+              "value": 59.66132571523206,
+              "total": 24153
+            }
+          ]
+        },
+        {
+          "title": "Reported condition prevalence by smoking history",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "No",
+              "value": 33.25190140882552,
+              "total": 187887
+            },
+            {
+              "label": "Yes",
+              "value": 42.2536919671286,
+              "total": 131908
+            }
+          ]
+        },
+        {
+          "title": "Reported condition prevalence by physical activity",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "No",
+              "value": 47.61546813664078,
+              "total": 71838
+            },
+            {
+              "label": "Yes",
+              "value": 33.879261323535935,
+              "total": 247957
+            }
+          ]
+        },
+        {
+          "title": "BMI distribution (kg/m\u00b2)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201318.5",
+              "value": 5110
+            },
+            {
+              "label": "18.5\u201325",
+              "value": 97331
+            },
+            {
+              "label": "25\u201330",
+              "value": 114512
+            },
+            {
+              "label": "30\u201335",
+              "value": 61345
+            },
+            {
+              "label": "35\u201340",
+              "value": 25112
+            },
+            {
+              "label": "40\u201350",
+              "value": 13868
+            },
+            {
+              "label": "50+",
+              "value": 2517
+            }
+          ]
+        },
+        {
+          "title": "Sleep duration (hours)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "1.0",
+              "value": 551
+            },
+            {
+              "label": "2.0",
+              "value": 788
+            },
+            {
+              "label": "3.0",
+              "value": 1992
+            },
+            {
+              "label": "4.0",
+              "value": 7750
+            },
+            {
+              "label": "5.0",
+              "value": 19184
+            },
+            {
+              "label": "6.0",
+              "value": 66721
+            },
+            {
+              "label": "7.0",
+              "value": 97751
+            },
+            {
+              "label": "8.0",
+              "value": 97602
+            },
+            {
+              "label": "9.0",
+              "value": 16041
+            },
+            {
+              "label": "10.0",
+              "value": 7796
+            },
+            {
+              "label": "11.0",
+              "value": 415
+            },
+            {
+              "label": "12.0",
+              "value": 2205
+            },
+            {
+              "label": "13.0",
+              "value": 97
+            },
+            {
+              "label": "14.0",
+              "value": 243
+            },
+            {
+              "label": "15.0",
+              "value": 189
+            },
+            {
+              "label": "16.0",
+              "value": 236
+            },
+            {
+              "label": "17.0",
+              "value": 21
+            },
+            {
+              "label": "18.0",
+              "value": 102
+            },
+            {
+              "label": "19.0",
+              "value": 3
+            },
+            {
+              "label": "20.0",
+              "value": 64
+            },
+            {
+              "label": "21.0",
+              "value": 2
+            },
+            {
+              "label": "22.0",
+              "value": 9
+            },
+            {
+              "label": "23.0",
+              "value": 3
+            },
+            {
+              "label": "24.0",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "title": "General health",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "Excellent",
+              "value": 66842
+            },
+            {
+              "label": "Fair",
+              "value": 34677
+            },
+            {
+              "label": "Good",
+              "value": 93129
+            },
+            {
+              "label": "Poor",
+              "value": 11289
+            },
+            {
+              "label": "Very good",
+              "value": 113858
+            }
+          ]
+        },
+        {
+          "title": "Poor physical health days",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 226589
+            },
+            {
+              "label": "1.0",
+              "value": 10489
+            },
+            {
+              "label": "2.0",
+              "value": 14880
+            },
+            {
+              "label": "3.0",
+              "value": 8617
+            },
+            {
+              "label": "4.0",
+              "value": 4468
+            },
+            {
+              "label": "5.0",
+              "value": 7606
+            },
+            {
+              "label": "6.0",
+              "value": 1270
+            },
+            {
+              "label": "7.0",
+              "value": 4629
+            },
+            {
+              "label": "8.0",
+              "value": 924
+            },
+            {
+              "label": "9.0",
+              "value": 180
+            },
+            {
+              "label": "10.0",
+              "value": 5453
+            },
+            {
+              "label": "11.0",
+              "value": 85
+            },
+            {
+              "label": "12.0",
+              "value": 605
+            },
+            {
+              "label": "13.0",
+              "value": 91
+            },
+            {
+              "label": "14.0",
+              "value": 2893
+            },
+            {
+              "label": "15.0",
+              "value": 5012
+            },
+            {
+              "label": "16.0",
+              "value": 135
+            },
+            {
+              "label": "17.0",
+              "value": 110
+            },
+            {
+              "label": "18.0",
+              "value": 167
+            },
+            {
+              "label": "19.0",
+              "value": 35
+            },
+            {
+              "label": "20.0",
+              "value": 3216
+            },
+            {
+              "label": "21.0",
+              "value": 626
+            },
+            {
+              "label": "22.0",
+              "value": 89
+            },
+            {
+              "label": "23.0",
+              "value": 46
+            },
+            {
+              "label": "24.0",
+              "value": 67
+            },
+            {
+              "label": "25.0",
+              "value": 1164
+            },
+            {
+              "label": "26.0",
+              "value": 66
+            },
+            {
+              "label": "27.0",
+              "value": 124
+            },
+            {
+              "label": "28.0",
+              "value": 446
+            },
+            {
+              "label": "29.0",
+              "value": 204
+            },
+            {
+              "label": "30.0",
+              "value": 19509
+            }
+          ]
+        },
+        {
+          "title": "Poor mental health days",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 205401
+            },
+            {
+              "label": "1.0",
+              "value": 9291
+            },
+            {
+              "label": "2.0",
+              "value": 16495
+            },
+            {
+              "label": "3.0",
+              "value": 10466
+            },
+            {
+              "label": "4.0",
+              "value": 5379
+            },
+            {
+              "label": "5.0",
+              "value": 14149
+            },
+            {
+              "label": "6.0",
+              "value": 1510
+            },
+            {
+              "label": "7.0",
+              "value": 5528
+            },
+            {
+              "label": "8.0",
+              "value": 1094
+            },
+            {
+              "label": "9.0",
+              "value": 203
+            },
+            {
+              "label": "10.0",
+              "value": 10513
+            },
+            {
+              "label": "11.0",
+              "value": 83
+            },
+            {
+              "label": "12.0",
+              "value": 757
+            },
+            {
+              "label": "13.0",
+              "value": 110
+            },
+            {
+              "label": "14.0",
+              "value": 2048
+            },
+            {
+              "label": "15.0",
+              "value": 9896
+            },
+            {
+              "label": "16.0",
+              "value": 152
+            },
+            {
+              "label": "17.0",
+              "value": 128
+            },
+            {
+              "label": "18.0",
+              "value": 211
+            },
+            {
+              "label": "19.0",
+              "value": 21
+            },
+            {
+              "label": "20.0",
+              "value": 5431
+            },
+            {
+              "label": "21.0",
+              "value": 352
+            },
+            {
+              "label": "22.0",
+              "value": 98
+            },
+            {
+              "label": "23.0",
+              "value": 68
+            },
+            {
+              "label": "24.0",
+              "value": 67
+            },
+            {
+              "label": "25.0",
+              "value": 1954
+            },
+            {
+              "label": "26.0",
+              "value": 59
+            },
+            {
+              "label": "27.0",
+              "value": 126
+            },
+            {
+              "label": "28.0",
+              "value": 515
+            },
+            {
+              "label": "29.0",
+              "value": 317
+            },
+            {
+              "label": "30.0",
+              "value": 17373
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Female",
+      "records": 167805,
+      "charts": [
+        {
+          "title": "Reported condition prevalence by age",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "18-24",
+              "value": 21.45431418274327,
+              "total": 9434
+            },
+            {
+              "label": "25-29",
+              "value": 22.12166918049271,
+              "total": 7956
+            },
+            {
+              "label": "30-34",
+              "value": 22.048192771084338,
+              "total": 9130
+            },
+            {
+              "label": "35-39",
+              "value": 22.55689424364123,
+              "total": 10458
+            },
+            {
+              "label": "40-44",
+              "value": 26.287436084733386,
+              "total": 10952
+            },
+            {
+              "label": "45-49",
+              "value": 29.94404616191642,
+              "total": 11438
+            },
+            {
+              "label": "50-54",
+              "value": 33.348331458567685,
+              "total": 13335
+            },
+            {
+              "label": "55-59",
+              "value": 37.211855104281014,
+              "total": 15487
+            },
+            {
+              "label": "60-64",
+              "value": 40.382426587753244,
+              "total": 17572
+            },
+            {
+              "label": "65-69",
+              "value": 43.628102836879435,
+              "total": 18048
+            },
+            {
+              "label": "70-74",
+              "value": 48.692141143425594,
+              "total": 17089
+            },
+            {
+              "label": "75-79",
+              "value": 53.16652994257588,
+              "total": 12190
+            },
+            {
+              "label": "80 or older",
+              "value": 54.69556944821963,
+              "total": 14716
+            }
+          ]
+        },
+        {
+          "title": "Reported condition prevalence by smoking history",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "No",
+              "value": 34.0685436376762,
+              "total": 105276
+            },
+            {
+              "label": "Yes",
+              "value": 42.58024276735595,
+              "total": 62529
+            }
+          ]
+        },
+        {
+          "title": "Reported condition prevalence by physical activity",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "No",
+              "value": 48.35618782234607,
+              "total": 40911
+            },
+            {
+              "label": "Yes",
+              "value": 33.65643765662679,
+              "total": 126894
+            }
+          ]
+        },
+        {
+          "title": "BMI distribution (kg/m\u00b2)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201318.5",
+              "value": 3497
+            },
+            {
+              "label": "18.5\u201325",
+              "value": 58871
+            },
+            {
+              "label": "25\u201330",
+              "value": 51554
+            },
+            {
+              "label": "30\u201335",
+              "value": 30054
+            },
+            {
+              "label": "35\u201340",
+              "value": 13608
+            },
+            {
+              "label": "40\u201350",
+              "value": 8589
+            },
+            {
+              "label": "50+",
+              "value": 1632
+            }
+          ]
+        },
+        {
+          "title": "Sleep duration (hours)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "1.0",
+              "value": 263
+            },
+            {
+              "label": "2.0",
+              "value": 391
+            },
+            {
+              "label": "3.0",
+              "value": 1024
+            },
+            {
+              "label": "4.0",
+              "value": 4119
+            },
+            {
+              "label": "5.0",
+              "value": 10462
+            },
+            {
+              "label": "6.0",
+              "value": 34292
+            },
+            {
+              "label": "7.0",
+              "value": 49761
+            },
+            {
+              "label": "8.0",
+              "value": 52133
+            },
+            {
+              "label": "9.0",
+              "value": 8998
+            },
+            {
+              "label": "10.0",
+              "value": 4378
+            },
+            {
+              "label": "11.0",
+              "value": 217
+            },
+            {
+              "label": "12.0",
+              "value": 1214
+            },
+            {
+              "label": "13.0",
+              "value": 41
+            },
+            {
+              "label": "14.0",
+              "value": 136
+            },
+            {
+              "label": "15.0",
+              "value": 110
+            },
+            {
+              "label": "16.0",
+              "value": 145
+            },
+            {
+              "label": "17.0",
+              "value": 7
+            },
+            {
+              "label": "18.0",
+              "value": 56
+            },
+            {
+              "label": "19.0",
+              "value": 1
+            },
+            {
+              "label": "20.0",
+              "value": 38
+            },
+            {
+              "label": "22.0",
+              "value": 3
+            },
+            {
+              "label": "24.0",
+              "value": 16
+            }
+          ]
+        },
+        {
+          "title": "General health",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "Excellent",
+              "value": 33661
+            },
+            {
+              "label": "Fair",
+              "value": 19311
+            },
+            {
+              "label": "Good",
+              "value": 48603
+            },
+            {
+              "label": "Poor",
+              "value": 6238
+            },
+            {
+              "label": "Very good",
+              "value": 59992
+            }
+          ]
+        },
+        {
+          "title": "Poor physical health days",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 114338
+            },
+            {
+              "label": "1.0",
+              "value": 5795
+            },
+            {
+              "label": "2.0",
+              "value": 8262
+            },
+            {
+              "label": "3.0",
+              "value": 4956
+            },
+            {
+              "label": "4.0",
+              "value": 2572
+            },
+            {
+              "label": "5.0",
+              "value": 4482
+            },
+            {
+              "label": "6.0",
+              "value": 720
+            },
+            {
+              "label": "7.0",
+              "value": 2760
+            },
+            {
+              "label": "8.0",
+              "value": 552
+            },
+            {
+              "label": "9.0",
+              "value": 104
+            },
+            {
+              "label": "10.0",
+              "value": 3247
+            },
+            {
+              "label": "11.0",
+              "value": 51
+            },
+            {
+              "label": "12.0",
+              "value": 344
+            },
+            {
+              "label": "13.0",
+              "value": 45
+            },
+            {
+              "label": "14.0",
+              "value": 1803
+            },
+            {
+              "label": "15.0",
+              "value": 3014
+            },
+            {
+              "label": "16.0",
+              "value": 82
+            },
+            {
+              "label": "17.0",
+              "value": 64
+            },
+            {
+              "label": "18.0",
+              "value": 100
+            },
+            {
+              "label": "19.0",
+              "value": 19
+            },
+            {
+              "label": "20.0",
+              "value": 1965
+            },
+            {
+              "label": "21.0",
+              "value": 392
+            },
+            {
+              "label": "22.0",
+              "value": 49
+            },
+            {
+              "label": "23.0",
+              "value": 33
+            },
+            {
+              "label": "24.0",
+              "value": 40
+            },
+            {
+              "label": "25.0",
+              "value": 739
+            },
+            {
+              "label": "26.0",
+              "value": 42
+            },
+            {
+              "label": "27.0",
+              "value": 74
+            },
+            {
+              "label": "28.0",
+              "value": 262
+            },
+            {
+              "label": "29.0",
+              "value": 106
+            },
+            {
+              "label": "30.0",
+              "value": 10793
+            }
+          ]
+        },
+        {
+          "title": "Poor mental health days",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 97307
+            },
+            {
+              "label": "1.0",
+              "value": 5281
+            },
+            {
+              "label": "2.0",
+              "value": 9938
+            },
+            {
+              "label": "3.0",
+              "value": 6300
+            },
+            {
+              "label": "4.0",
+              "value": 3213
+            },
+            {
+              "label": "5.0",
+              "value": 8772
+            },
+            {
+              "label": "6.0",
+              "value": 845
+            },
+            {
+              "label": "7.0",
+              "value": 3521
+            },
+            {
+              "label": "8.0",
+              "value": 661
+            },
+            {
+              "label": "9.0",
+              "value": 118
+            },
+            {
+              "label": "10.0",
+              "value": 6636
+            },
+            {
+              "label": "11.0",
+              "value": 40
+            },
+            {
+              "label": "12.0",
+              "value": 442
+            },
+            {
+              "label": "13.0",
+              "value": 57
+            },
+            {
+              "label": "14.0",
+              "value": 1405
+            },
+            {
+              "label": "15.0",
+              "value": 6425
+            },
+            {
+              "label": "16.0",
+              "value": 100
+            },
+            {
+              "label": "17.0",
+              "value": 78
+            },
+            {
+              "label": "18.0",
+              "value": 119
+            },
+            {
+              "label": "19.0",
+              "value": 15
+            },
+            {
+              "label": "20.0",
+              "value": 3534
+            },
+            {
+              "label": "21.0",
+              "value": 209
+            },
+            {
+              "label": "22.0",
+              "value": 56
+            },
+            {
+              "label": "23.0",
+              "value": 42
+            },
+            {
+              "label": "24.0",
+              "value": 38
+            },
+            {
+              "label": "25.0",
+              "value": 1277
+            },
+            {
+              "label": "26.0",
+              "value": 36
+            },
+            {
+              "label": "27.0",
+              "value": 84
+            },
+            {
+              "label": "28.0",
+              "value": 306
+            },
+            {
+              "label": "29.0",
+              "value": 169
+            },
+            {
+              "label": "30.0",
+              "value": 10781
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Male",
+      "records": 151990,
+      "charts": [
+        {
+          "title": "Reported condition prevalence by age",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "18-24",
+              "value": 18.29750644883921,
+              "total": 11630
+            },
+            {
+              "label": "25-29",
+              "value": 17.246360706745197,
+              "total": 8999
+            },
+            {
+              "label": "30-34",
+              "value": 16.81388340434376,
+              "total": 9623
+            },
+            {
+              "label": "35-39",
+              "value": 17.300832342449464,
+              "total": 10092
+            },
+            {
+              "label": "40-44",
+              "value": 20.50925004973145,
+              "total": 10054
+            },
+            {
+              "label": "45-49",
+              "value": 24.94929006085193,
+              "total": 10353
+            },
+            {
+              "label": "50-54",
+              "value": 30.00747073960322,
+              "total": 12047
+            },
+            {
+              "label": "55-59",
+              "value": 35.86545199719692,
+              "total": 14270
+            },
+            {
+              "label": "60-64",
+              "value": 42.491001613503784,
+              "total": 16114
+            },
+            {
+              "label": "65-69",
+              "value": 49.41936285164255,
+              "total": 16103
+            },
+            {
+              "label": "70-74",
+              "value": 58.52175157412708,
+              "total": 13976
+            },
+            {
+              "label": "75-79",
+              "value": 64.07662505380974,
+              "total": 9292
+            },
+            {
+              "label": "80 or older",
+              "value": 67.40489562360919,
+              "total": 9437
+            }
+          ]
+        },
+        {
+          "title": "Reported condition prevalence by smoking history",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "No",
+              "value": 32.21120674002251,
+              "total": 82611
+            },
+            {
+              "label": "Yes",
+              "value": 41.959382522088816,
+              "total": 69379
+            }
+          ]
+        },
+        {
+          "title": "Reported condition prevalence by physical activity",
+          "unit": "percent",
+          "rows": [
+            {
+              "label": "No",
+              "value": 46.63562582856404,
+              "total": 30927
+            },
+            {
+              "label": "Yes",
+              "value": 34.1128172934753,
+              "total": 121063
+            }
+          ]
+        },
+        {
+          "title": "BMI distribution (kg/m\u00b2)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0\u201318.5",
+              "value": 1613
+            },
+            {
+              "label": "18.5\u201325",
+              "value": 38460
+            },
+            {
+              "label": "25\u201330",
+              "value": 62958
+            },
+            {
+              "label": "30\u201335",
+              "value": 31291
+            },
+            {
+              "label": "35\u201340",
+              "value": 11504
+            },
+            {
+              "label": "40\u201350",
+              "value": 5279
+            },
+            {
+              "label": "50+",
+              "value": 885
+            }
+          ]
+        },
+        {
+          "title": "Sleep duration (hours)",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "1.0",
+              "value": 288
+            },
+            {
+              "label": "2.0",
+              "value": 397
+            },
+            {
+              "label": "3.0",
+              "value": 968
+            },
+            {
+              "label": "4.0",
+              "value": 3631
+            },
+            {
+              "label": "5.0",
+              "value": 8722
+            },
+            {
+              "label": "6.0",
+              "value": 32429
+            },
+            {
+              "label": "7.0",
+              "value": 47990
+            },
+            {
+              "label": "8.0",
+              "value": 45469
+            },
+            {
+              "label": "9.0",
+              "value": 7043
+            },
+            {
+              "label": "10.0",
+              "value": 3418
+            },
+            {
+              "label": "11.0",
+              "value": 198
+            },
+            {
+              "label": "12.0",
+              "value": 991
+            },
+            {
+              "label": "13.0",
+              "value": 56
+            },
+            {
+              "label": "14.0",
+              "value": 107
+            },
+            {
+              "label": "15.0",
+              "value": 79
+            },
+            {
+              "label": "16.0",
+              "value": 91
+            },
+            {
+              "label": "17.0",
+              "value": 14
+            },
+            {
+              "label": "18.0",
+              "value": 46
+            },
+            {
+              "label": "19.0",
+              "value": 2
+            },
+            {
+              "label": "20.0",
+              "value": 26
+            },
+            {
+              "label": "21.0",
+              "value": 2
+            },
+            {
+              "label": "22.0",
+              "value": 6
+            },
+            {
+              "label": "23.0",
+              "value": 3
+            },
+            {
+              "label": "24.0",
+              "value": 14
+            }
+          ]
+        },
+        {
+          "title": "General health",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "Excellent",
+              "value": 33181
+            },
+            {
+              "label": "Fair",
+              "value": 15366
+            },
+            {
+              "label": "Good",
+              "value": 44526
+            },
+            {
+              "label": "Poor",
+              "value": 5051
+            },
+            {
+              "label": "Very good",
+              "value": 53866
+            }
+          ]
+        },
+        {
+          "title": "Poor physical health days",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 112251
+            },
+            {
+              "label": "1.0",
+              "value": 4694
+            },
+            {
+              "label": "2.0",
+              "value": 6618
+            },
+            {
+              "label": "3.0",
+              "value": 3661
+            },
+            {
+              "label": "4.0",
+              "value": 1896
+            },
+            {
+              "label": "5.0",
+              "value": 3124
+            },
+            {
+              "label": "6.0",
+              "value": 550
+            },
+            {
+              "label": "7.0",
+              "value": 1869
+            },
+            {
+              "label": "8.0",
+              "value": 372
+            },
+            {
+              "label": "9.0",
+              "value": 76
+            },
+            {
+              "label": "10.0",
+              "value": 2206
+            },
+            {
+              "label": "11.0",
+              "value": 34
+            },
+            {
+              "label": "12.0",
+              "value": 261
+            },
+            {
+              "label": "13.0",
+              "value": 46
+            },
+            {
+              "label": "14.0",
+              "value": 1090
+            },
+            {
+              "label": "15.0",
+              "value": 1998
+            },
+            {
+              "label": "16.0",
+              "value": 53
+            },
+            {
+              "label": "17.0",
+              "value": 46
+            },
+            {
+              "label": "18.0",
+              "value": 67
+            },
+            {
+              "label": "19.0",
+              "value": 16
+            },
+            {
+              "label": "20.0",
+              "value": 1251
+            },
+            {
+              "label": "21.0",
+              "value": 234
+            },
+            {
+              "label": "22.0",
+              "value": 40
+            },
+            {
+              "label": "23.0",
+              "value": 13
+            },
+            {
+              "label": "24.0",
+              "value": 27
+            },
+            {
+              "label": "25.0",
+              "value": 425
+            },
+            {
+              "label": "26.0",
+              "value": 24
+            },
+            {
+              "label": "27.0",
+              "value": 50
+            },
+            {
+              "label": "28.0",
+              "value": 184
+            },
+            {
+              "label": "29.0",
+              "value": 98
+            },
+            {
+              "label": "30.0",
+              "value": 8716
+            }
+          ]
+        },
+        {
+          "title": "Poor mental health days",
+          "unit": "count",
+          "rows": [
+            {
+              "label": "0.0",
+              "value": 108094
+            },
+            {
+              "label": "1.0",
+              "value": 4010
+            },
+            {
+              "label": "2.0",
+              "value": 6557
+            },
+            {
+              "label": "3.0",
+              "value": 4166
+            },
+            {
+              "label": "4.0",
+              "value": 2166
+            },
+            {
+              "label": "5.0",
+              "value": 5377
+            },
+            {
+              "label": "6.0",
+              "value": 665
+            },
+            {
+              "label": "7.0",
+              "value": 2007
+            },
+            {
+              "label": "8.0",
+              "value": 433
+            },
+            {
+              "label": "9.0",
+              "value": 85
+            },
+            {
+              "label": "10.0",
+              "value": 3877
+            },
+            {
+              "label": "11.0",
+              "value": 43
+            },
+            {
+              "label": "12.0",
+              "value": 315
+            },
+            {
+              "label": "13.0",
+              "value": 53
+            },
+            {
+              "label": "14.0",
+              "value": 643
+            },
+            {
+              "label": "15.0",
+              "value": 3471
+            },
+            {
+              "label": "16.0",
+              "value": 52
+            },
+            {
+              "label": "17.0",
+              "value": 50
+            },
+            {
+              "label": "18.0",
+              "value": 92
+            },
+            {
+              "label": "19.0",
+              "value": 6
+            },
+            {
+              "label": "20.0",
+              "value": 1897
+            },
+            {
+              "label": "21.0",
+              "value": 143
+            },
+            {
+              "label": "22.0",
+              "value": 42
+            },
+            {
+              "label": "23.0",
+              "value": 26
+            },
+            {
+              "label": "24.0",
+              "value": 29
+            },
+            {
+              "label": "25.0",
+              "value": 677
+            },
+            {
+              "label": "26.0",
+              "value": 23
+            },
+            {
+              "label": "27.0",
+              "value": 42
+            },
+            {
+              "label": "28.0",
+              "value": 209
+            },
+            {
+              "label": "29.0",
+              "value": 148
+            },
+            {
+              "label": "30.0",
+              "value": 6592
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
