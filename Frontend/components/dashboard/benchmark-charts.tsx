@@ -19,23 +19,31 @@ const teal = "hsl(var(--chart-1))"
 export function DistributionChart({ chart, horizontal = false }: { chart: DataChart; horizontal?: boolean }) {
   const isPercent = chart.unit === "percent"
   const height = horizontal ? Math.max(160, chart.rows.length * 32 + 28) : 245
+  const domain: [number, number | "auto"] = isPercent ? [0, 100] : [0, "auto"]
+  const formatValue = (value: number) => isPercent ? `${value}%` : number.format(value)
   return (
     <Panel title={chart.title}>
       <div style={{ height }} role="img" aria-label={chart.title}>
         <ResponsiveContainer width="100%" height="100%" minWidth={0}>
           <BarChart data={chart.rows} layout={horizontal ? "vertical" : "horizontal"} margin={{ right: 12, top: 6 }}>
             <CartesianGrid stroke="hsl(var(--border))" vertical={horizontal} horizontal={!horizontal} />
-            {horizontal ? (
-              <>
-                <XAxis type="number" domain={isPercent ? [0, 100] : [0, "auto"]} tick={axisStyle} tickFormatter={value => isPercent ? `${value}%` : number.format(value)} />
-                <YAxis type="category" dataKey="label" width={128} tick={axisStyle} interval={0} />
-              </>
-            ) : (
-              <>
-                <XAxis dataKey="label" tick={axisStyle} minTickGap={8} />
-                <YAxis width={52} domain={isPercent ? [0, 100] : [0, "auto"]} tick={axisStyle} tickFormatter={value => isPercent ? `${value}%` : number.format(value)} />
-              </>
-            )}
+            <XAxis
+              type={horizontal ? "number" : "category"}
+              dataKey={horizontal ? undefined : "label"}
+              domain={horizontal ? domain : undefined}
+              tick={axisStyle}
+              tickFormatter={horizontal ? formatValue : undefined}
+              minTickGap={8}
+            />
+            <YAxis
+              type={horizontal ? "category" : "number"}
+              dataKey={horizontal ? "label" : undefined}
+              domain={horizontal ? undefined : domain}
+              tick={axisStyle}
+              width={horizontal ? 128 : 52}
+              interval={horizontal ? 0 : undefined}
+              tickFormatter={horizontal ? (label: string) => label.length > 19 ? `${label.slice(0, 18)}…` : label : formatValue}
+            />
             <Tooltip
               contentStyle={tooltipStyle}
               itemStyle={{ color: "hsl(var(--foreground))" }}

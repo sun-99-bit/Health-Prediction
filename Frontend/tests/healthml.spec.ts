@@ -50,6 +50,10 @@ test("every aggregate chart renders on a tablet and responds to cohort filters",
         const graphic = page.getByRole("img", { name: chart.title, exact: true })
         await expect(graphic).toBeVisible()
         await expect(graphic.locator("svg.recharts-surface")).toBeVisible()
+        await expect(graphic.locator(".recharts-xAxis .recharts-cartesian-axis-tick").first()).toBeVisible()
+        await expect(graphic.locator(".recharts-yAxis .recharts-cartesian-axis-tick").first()).toBeVisible()
+        const nonzeroRows = chart.rows.filter(row => row.value > 0)
+        await expect(graphic.locator(".recharts-bar-rectangle path")).toHaveCount(nonzeroRows.length)
       }
     }
   }
